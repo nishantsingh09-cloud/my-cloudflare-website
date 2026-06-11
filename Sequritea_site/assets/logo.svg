@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Sequritea logo">
+  <rect width="120" height="120" rx="24" fill="#0f766e"/>
+  <path d="M34 38c0-10 8-18 18-18h16c10 0 18 8 18 18 0 8-5 14-12 17l-8 3 8 3c7 3 12 9 12 17 0 10-8 18-18 18H52c-10 0-18-8-18-18" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="84" cy="30" r="6" fill="#99f6e4"/>
+</svg>
